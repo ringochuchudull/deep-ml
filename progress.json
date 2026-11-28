@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T06:50:54.777Z",
+  "generated_at": "2026-11-29T05:56:39.299Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -13,6 +13,45 @@
       "last_pushed_at": "2026-11-28T06:46:50.013Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:943": {
+      "kind": "problem",
+      "id": "943",
+      "title": "Tokenizer with Unknown and End-of-Text Tokens",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/943",
+      "path": "problems/0943-tokenizer-with-unknown-and-end-of-text-tokens",
+      "first_solved_at": "2026-11-28T07:08:11.008Z",
+      "last_pushed_at": "2026-11-28T07:08:11.008Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:104": {
+      "kind": "problem",
+      "id": "104",
+      "title": "Binary Classification with Logistic Regression",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/104",
+      "path": "problems/0104-binary-classification-with-logistic-regression",
+      "first_solved_at": "2026-11-28T07:38:11.213Z",
+      "last_pushed_at": "2026-11-28T07:38:11.213Z",
+      "language": "python",
+      "lines": 21
+    },
+    "problem:106": {
+      "kind": "problem",
+      "id": "106",
+      "title": "Train Logistic Regression with Gradient Descent",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/106",
+      "path": "problems/0106-train-logistic-regression-with-gradient-descent",
+      "first_solved_at": "2026-11-28T07:52:23.635Z",
+      "last_pushed_at": "2026-11-28T07:52:23.635Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
